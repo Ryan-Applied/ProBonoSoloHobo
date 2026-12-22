@@ -22,8 +22,6 @@ harming, deceiving or exploiting people.
 - The Python code and synthetic fixtures in `SOC_Lab` (inside
   `Solo_Hobo_Field_Kit.zip`) are additionally available under the MIT licence
   included there.
-- Where a file inside the field kit says the licence does not extend to the
-  books, this repository-level permission is the later statement and applies.
 - Third-party products, services, trademarks and linked sources mentioned in
   the work belong to their owners and keep their own terms.
 
